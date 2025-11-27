@@ -1,0 +1,89 @@
+Arachno SoundFont - Version 1.0
+Copyright (C) 2003-2012 Maxime Abbey
+
+Site Web : http://www.arachnosoft.com
+E-Mail : contact@arachnosoft.com
+
+===============================================================================
+
+INTRODUCTION
+
+Merci pour l'intérêt que vous portez à Arachno SoundFont !
+
+Arachno SoundFont est une banque de sons conforme aux spécifications
+General MIDI, comprenant 128 instruments ("presets") et 9 kits de
+batterie GM/GS, conçue pour offrir plus de réalisme lors de la lecture
+de vos fichiers et arrangements MIDI. Elle a été pensée pour être utilisée
+avec un synthétiseur compatible avec le format SoundFont 2.x, qu'il soit
+matériel (comme sur les Sound Blaster Live!/Audigy/X-Fi) ou logiciel (comme
+SynthFont).
+
+Commencez par utiliser sfArk (http://www.melodymachine.com) afin de
+décompresser le fichier .sfArk fourni en fichier SoundFont 2.1 (.sf2) 
+que vous pourrez utiliser avec votre échantillonneur SoundFont matériel ou
+logiciel. Ce programme est fourni dans l'archive ZIP d'origine d'Arachno
+SoundFont pour vous faciliter la tâche, dans un sous-dossier nommé "sfArk".
+
+Je vous invite à lire la documentation au format HTML fournie dans cette
+archive, dans le sous-dossier "Documentation", pour plus d'informations sur
+ce projet.
+
+A PROPOS D'ARACHNO SOUNDFONT
+
+Ce projet de banque SoundFont a débuté au milieu de l'année 2003, en tant
+qu'amélioration d'une banque existante, Magic SoundFont, conçue par Dennis
+Deutschmann, pour répondre à mes propres besoins de lecture de fichiers MIDI.
+
+Acquérant de solides bases en édition de SoundFonts au fil des ans, j'ai
+remplacé un très grand nombre de presets de la banque d'origine avec de
+nouveaux sons et instruments, de sources diverses et variées, pour donner
+naissance à ma propre banque de sons personnalisée, Arachno SoundFont.
+
+Après avoir laissé cette banque telle quelle pendant plus de trois ans (depuis
+le 17 mai 2007) pour de nombreuses raisons, j'ai finalement trouvé le temps
+d'écrire sa documentation et de la publier pour la première fois sur internet,
+comme création informatique gratuite ("freeware").
+
+INFORMATIONS IMPORTANTES RELATIVES AUX LICENCES D'UTILISATION
+
+De nombreuses portions de cette banque proviennent de sources diverses
+(collections de banques SoundFont et GigaSampler, échantillons de
+synthétiseurs tiers), mentionnées dans la documentation jointe.
+
+Vous êtes libre d'utiliser Arachno SoundFont dans tous vos projets.
+Mais, gardez à l'esprit que cette banque vous est avant tout proposée
+pour une utilisation privée et non commerciale, vu qu'elle utilise en partie
+le travail d'autres auteurs.
+
+Si vous souhaitez l'utiliser à des fins commerciales, je vous serais gré
+d'obtenir une autorisation écrite de la part des auteurs originaux
+mentionnés dans la documentation.
+
+ME CONTACTER
+
+Vous avez apprécié mon travail ? Je serais ravi de connaître votre opinion !
+Si vous avez créé quoi que ce soit à l'aide d'Arachno SoundFont (pistes
+audio, presets EAX, fichiers MIDI), je serai très heureux d'en être informé !
+
+Un nombre incalculable d'heures, de jours et de semaines ont été consacrés
+à ce projet, à la recherche d'instruments et de sonorités intéressantes,
+en vue de les intégrer dans une banque globale, en les paramétrant et en
+les testant sur un très grand nombre de fichiers MIDI.
+
+Arachno SoundFont est distribuée GRATUITEMENT, pour votre plaisir d'écoute
+personnel et pour tous vos besoins de production audio. Toutefois, si vous
+estimez que mon travail mérite une quelconque aide financière, vous pouvez
+effectuer un don, de n'importe quel montant, depuis mon site Web.
+
+Merci pour l'intérêt que vous portez à ma SoundFont !
+En espérant vous lire bientôt.
+
+Maxime Abbey
+
+===============================================================================
+
+Arachno SoundFont - Version 1.0 - Copyright (C) 2003-2012 Maxime Abbey.
+
+Tous les sons utilisés dans Arachno SoundFont, ainsi que les exemples fournis
+et mentionnés dans la documentation, demeurent la propriété de leurs
+auteurs respectifs.

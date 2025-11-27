@@ -1,0 +1,15 @@
+{
+  "status": "generated",
+  "emotion": "Hope",
+  "tempo": 90,
+  "key": "G major",
+  "instrumentation": "piano",
+  "genre": "inspirational orchestral",
+  "duration": 75,
+  "generated_at": 1763515637,
+  "format": "audio_metadata",
+  "description": "This is a inspirational orchestral piece designed to evoke a feeling of hope. It is composed in the key of {control_signals['key']} with a tempo of 90 BPM. The primary instrument is the piano, supported by violin, choir. The piece follows a medium verse structure, with an estimated duration of 40-55 seconds.",
+  "prompt": "Generate a inspirational orchestral composition in G major at 90 BPM, featuring piano, expressing hope, with mezzo-forte dynamics",
+  "dataset_enhanced": true,
+  "vocal_echo_boost": false
+}

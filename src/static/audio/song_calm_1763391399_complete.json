@@ -1,0 +1,57 @@
+{
+  "title": "Calm Composition",
+  "emotion": "Calm",
+  "musical_properties": {
+    "tempo_bpm": 60,
+    "tempo_marking": "Lento",
+    "key": "F major",
+    "mode": "major",
+    "instrumentation": [
+      "acoustic guitar",
+      "harp",
+      "soft strings"
+    ],
+    "genre": "ambient meditation",
+    "dynamics": "pianissimo"
+  },
+  "structure": {
+    "form": "extended composition",
+    "sections": [
+      "intro",
+      "verse",
+      "chorus",
+      "bridge",
+      "outro"
+    ],
+    "estimated_duration": "110-130 seconds",
+    "duration_seconds": 120
+  },
+  "generation_info": {
+    "status": "generated",
+    "emotion": "Calm",
+    "tempo": 60,
+    "key": "F major",
+    "instrumentation": "acoustic guitar",
+    "genre": "ambient meditation",
+    "duration": 125,
+    "generated_at": 1763391376,
+    "format": "wav",
+    "description": "This is a ambient meditation piece designed to evoke a feeling of calm. It is composed in the key of F major with a tempo of 60 BPM. The primary instrument is the acoustic guitar, supported by harp, soft strings. The piece follows a extended composition structure, with an estimated duration of 110-130 seconds.",
+    "prompt": "Generate a ambient meditation composition in F major at 60 BPM, featuring acoustic guitar, expressing calm, with pianissimo dynamics",
+    "dataset_enhanced": true,
+    "vocal_echo_boost": true,
+    "diffusion_used": false,
+    "diffusion_fallback": true,
+    "audio_file": "calm_1763391376.wav",
+    "audio_path": "C:\\Users\\heman\\Downloads\\download\\src\\static\\audio\\calm_1763391376.wav",
+    "poem": "The plates will still shift\nand the clouds will still spew.\nThe sun will slowly rise\nand the moon will follow too.\n\nLife’s beauty will continue\nto flourish all around,\nbut now you are gone,\nthese birds have no sound.\n\nAnd my heart does not beat.\nIt is still inside my chest.\nMy tears keep on falling\nand my head will not rest.\n\nBut I have no choice only\nto move through this life.\nEndlessly attempting\nto fill this longing that is rife.",
+    "include_vocals": true,
+    "voice_id": "en-US-JennyNeural",
+    "prefer_offline": false,
+    "generation_type": "fallback"
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1763391399,
+  "format": "complete_song_metadata"
+}

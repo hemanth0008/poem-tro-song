@@ -1,0 +1,11 @@
+{
+  "name": "Cinematic",
+  "description": "Music used in films, characterized by lush orchestrations and emotional, sweeping themes.",
+  "patterns": {
+    "tempo_bpm": [60, 130],
+    "key": ["any"],
+    "instruments": ["strings", "brass", "percussion", "choir", "piano"],
+    "rhythm_complexity": "variable",
+    "harmony_complexity": "high"
+  }
+}

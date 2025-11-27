@@ -1,0 +1,11 @@
+{
+  "name": "Jazz",
+  "description": "Characterized by swing and blue notes, complex chords, call and response vocals, polyrhythms and improvisation.",
+  "patterns": {
+    "tempo_bpm": [90, 140],
+    "key": ["C minor", "F major", "G major"],
+    "instruments": ["saxophone", "trumpet", "piano", "double bass", "drums"],
+    "rhythm_complexity": "high",
+    "harmony_complexity": "high"
+  }
+}

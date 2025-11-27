@@ -1,0 +1,14 @@
+{
+  "status": "generated",
+  "emotion": "Hope",
+  "tempo": 130,
+  "key": "G major",
+  "instrumentation": "piano",
+  "genre": "classical",
+  "duration": 70,
+  "generated_at": 1763279615,
+  "format": "audio_metadata",
+  "description": "This is a classical piece designed to evoke a feeling of hope. It is composed in the key of G major with a tempo of 130 BPM. The primary instrument is the piano, supported by violin, choir, tabla, bansuri. The piece follows a medium verse structure, with an estimated duration of 40-55 seconds.",
+  "prompt": "Generate a classical composition in G major at 130 BPM, featuring piano, expressing hope, with softer dynamics",
+  "dataset_enhanced": true
+}

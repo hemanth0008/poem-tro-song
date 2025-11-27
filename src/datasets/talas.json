@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Teentaal",
+    "matras": 16,
+    "vibhag": [4, 4, 4, 4],
+    "theka": "Dha Dhin Dhin Dha | Dha Dhin Dhin Dha | Na Tin Tin Na | Ta Dhin Dhin Dha"
+  },
+  {
+    "name": "Ektal",
+    "matras": 12,
+    "vibhag": [2, 2, 2, 2, 2, 2],
+    "theka": "Dhin Dhin | DhaGe TiRaKiTa | Tu Na | Kat Ta | DhaGe TiRaKiTa | Dhi Na"
+  },
+  {
+    "name": "Jhaptaal",
+    "matras": 10,
+    "vibhag": [2, 3, 2, 3],
+    "theka": "Dhi Na | Dhi Dhi Na | Ti Na | Dhi Dhi Na"
+  }
+]

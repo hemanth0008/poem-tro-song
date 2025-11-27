@@ -1,0 +1,107 @@
+{
+  "joy": {
+    "tempo_range": [
+      90,
+      140
+    ],
+    "key_preferences": [
+      "C major",
+      "D major",
+      "A major"
+    ],
+    "dynamics": "forte",
+    "typical_genres": [
+      "upbeat pop",
+      "electronic dance"
+    ],
+    "instrumentation": [
+      "piano",
+      "strings",
+      "drums"
+    ]
+  },
+  "sadness": {
+    "tempo_range": [
+      55,
+      80
+    ],
+    "key_preferences": [
+      "A minor",
+      "D minor",
+      "G minor"
+    ],
+    "dynamics": "piano",
+    "typical_genres": [
+      "melancholic ballad",
+      "ambient"
+    ],
+    "instrumentation": [
+      "piano",
+      "cello",
+      "acoustic guitar"
+    ]
+  },
+  "love": {
+    "tempo_range": [
+      65,
+      95
+    ],
+    "key_preferences": [
+      "E\u266d major",
+      "A major",
+      "F major"
+    ],
+    "dynamics": "mezzo-forte",
+    "typical_genres": [
+      "romantic ballad",
+      "pop ballad"
+    ],
+    "instrumentation": [
+      "piano",
+      "strings",
+      "acoustic guitar"
+    ]
+  },
+  "anger": {
+    "tempo_range": [
+      100,
+      160
+    ],
+    "key_preferences": [
+      "E minor",
+      "A minor",
+      "D minor"
+    ],
+    "dynamics": "fortissimo",
+    "typical_genres": [
+      "rock",
+      "metal"
+    ],
+    "instrumentation": [
+      "electric guitar",
+      "drums",
+      "bass"
+    ]
+  },
+  "calm": {
+    "tempo_range": [
+      60,
+      85
+    ],
+    "key_preferences": [
+      "G major",
+      "D major",
+      "E minor"
+    ],
+    "dynamics": "piano",
+    "typical_genres": [
+      "ambient",
+      "new age"
+    ],
+    "instrumentation": [
+      "piano",
+      "synth pads",
+      "acoustic guitar"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Calm Composition",
+  "emotion": "Calm",
+  "musical_properties": {
+    "tempo_bpm": 80,
+    "tempo_marking": "Lento",
+    "key": "F major",
+    "mode": "major",
+    "instrumentation": [
+      "acoustic guitar",
+      "harp",
+      "soft strings"
+    ],
+    "genre": "ambient meditation",
+    "dynamics": "pianissimo"
+  },
+  "structure": {
+    "form": "short verse",
+    "sections": [
+      "intro",
+      "verse",
+      "outro"
+    ],
+    "estimated_duration": "15-25 seconds",
+    "duration_seconds": 20
+  },
+  "generation_info": {
+    "status": "generated",
+    "emotion": "Calm",
+    "tempo": 80,
+    "key": "F major",
+    "instrumentation": "acoustic guitar",
+    "genre": "ambient meditation",
+    "duration": 35,
+    "generated_at": 1762935900,
+    "format": "wav",
+    "description": "This is a ambient meditation piece designed to evoke a feeling of calm. It is composed in the key of F major with a tempo of 80 BPM. The primary instrument is the acoustic guitar, supported by harp, soft strings. The piece follows a short verse structure, with an estimated duration of 15-25 seconds.",
+    "prompt": "Generate a ambient meditation composition in F major at 80 BPM, featuring acoustic guitar, expressing calm, with pianissimo dynamics",
+    "dataset_enhanced": true,
+    "diffusion_used": false,
+    "diffusion_fallback": true,
+    "audio_file": "calm_1762935900.wav",
+    "audio_path": "C:\\Users\\heman\\Downloads\\download\\src\\static\\audio\\calm_1762935900.wav",
+    "poem": "smoke",
+    "include_vocals": true,
+    "voice_id": "en-US-JennyNeural",
+    "generation_type": "fallback"
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1762935904,
+  "format": "complete_song_metadata"
+}

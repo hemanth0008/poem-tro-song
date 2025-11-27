@@ -1,0 +1,14 @@
+{
+  "status": "generated",
+  "emotion": "Sadness",
+  "tempo": 70,
+  "key": "A minor",
+  "instrumentation": "solo piano",
+  "genre": "melancholic ballad",
+  "duration": 40,
+  "generated_at": 1762843906,
+  "format": "audio_metadata",
+  "description": "This is a melancholic ballad piece designed to evoke a feeling of sadness. It is composed in the key of A minor with a tempo of 70 BPM. The primary instrument is the solo piano, supported by cello. The piece follows a short verse structure, with an estimated duration of 45-60 seconds.",
+  "prompt": "Generate a melancholic ballad composition in A minor at 70 BPM, featuring solo piano, expressing sadness, with piano dynamics with 4/4 with sparse notes rhythm",
+  "dataset_enhanced": true
+}

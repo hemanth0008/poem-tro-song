@@ -1,0 +1,52 @@
+{
+  "title": "Calm Composition",
+  "emotion": "Calm",
+  "musical_properties": {
+    "tempo_bpm": 60,
+    "tempo_marking": "Lento",
+    "key": "F major",
+    "mode": "major",
+    "instrumentation": [
+      "acoustic guitar",
+      "harp",
+      "soft strings"
+    ],
+    "genre": "ambient meditation",
+    "dynamics": "pianissimo"
+  },
+  "structure": {
+    "form": "short verse",
+    "sections": [
+      "intro",
+      "verse",
+      "outro"
+    ],
+    "estimated_duration": "12-18 seconds",
+    "duration_seconds": 15
+  },
+  "generation_info": {
+    "status": "generated",
+    "emotion": "Calm",
+    "tempo": 60,
+    "key": "F major",
+    "instrumentation": "acoustic guitar",
+    "genre": "ambient meditation",
+    "duration": 35,
+    "generated_at": 1763026286,
+    "format": "wav",
+    "description": "This is a ambient meditation piece designed to evoke a feeling of calm. It is composed in the key of F major with a tempo of 60 BPM. The primary instrument is the acoustic guitar, supported by harp, soft strings. The piece follows a short verse structure, with an estimated duration of 12-18 seconds.",
+    "prompt": "Generate a ambient meditation composition in F major at 60 BPM, featuring acoustic guitar, expressing calm, with pianissimo dynamics",
+    "dataset_enhanced": true,
+    "audio_file": "calm_1763026286.wav",
+    "audio_path": "C:\\Users\\heman\\Downloads\\download\\src\\static\\audio\\calm_1763026286.wav",
+    "poem": "If only I had turned around that night",
+    "include_vocals": false,
+    "voice_id": "en-US-JennyNeural",
+    "prefer_offline": true,
+    "generation_type": "fallback"
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1763026286,
+  "format": "complete_song_metadata"
+}

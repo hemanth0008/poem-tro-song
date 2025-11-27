@@ -1,0 +1,51 @@
+{
+  "title": "Sadness Composition",
+  "emotion": "Sadness",
+  "musical_properties": {
+    "tempo_bpm": 70,
+    "tempo_marking": "Adagio",
+    "key": "A minor",
+    "mode": "minor",
+    "instrumentation": [
+      "solo piano",
+      "cello"
+    ],
+    "genre": "melancholic ballad",
+    "dynamics": "piano"
+  },
+  "structure": {
+    "form": "short verse",
+    "sections": [
+      "intro",
+      "verse",
+      "outro"
+    ],
+    "estimated_duration": "12-18 seconds",
+    "duration_seconds": 15
+  },
+  "generation_info": {
+    "status": "generated",
+    "emotion": "Sadness",
+    "tempo": 70,
+    "key": "A minor",
+    "instrumentation": "solo piano",
+    "genre": "melancholic ballad",
+    "duration": 35,
+    "generated_at": 1762956545,
+    "format": "wav",
+    "description": "This is a melancholic ballad piece designed to evoke a feeling of sadness. It is composed in the key of A minor with a tempo of 70 BPM. The primary instrument is the solo piano, supported by cello. The piece follows a short verse structure, with an estimated duration of 12-18 seconds.",
+    "prompt": "Generate a melancholic ballad composition in A minor at 70 BPM, featuring solo piano, expressing sadness, with piano dynamics with 6/8 flowing rhythm",
+    "dataset_enhanced": true,
+    "audio_file": "sadness_1762956545.wav",
+    "audio_path": "C:\\Users\\heman\\Downloads\\download\\src\\static\\audio\\sadness_1762956545.wav",
+    "poem": "Blue sky\\nQuiet breeze",
+    "include_vocals": true,
+    "voice_id": "en-US-JennyNeural",
+    "prefer_offline": true,
+    "generation_type": "fallback"
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1762956545,
+  "format": "complete_song_metadata"
+}

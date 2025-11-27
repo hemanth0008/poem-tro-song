@@ -1,0 +1,15 @@
+{
+  "status": "generated",
+  "emotion": "Joy",
+  "tempo": 120,
+  "key": "C major",
+  "instrumentation": "piano",
+  "genre": "uplifting orchestral",
+  "duration": 160,
+  "generated_at": 1763517713,
+  "format": "audio_metadata",
+  "description": "This is a uplifting orchestral piece designed to evoke a feeling of joy. It is composed in the key of {control_signals['key']} with a tempo of 120 BPM. The primary instrument is the piano, supported by strings, flute. The piece follows a extended composition structure, with an estimated duration of 110-130 seconds.",
+  "prompt": "Generate a uplifting orchestral composition in C major at 120 BPM, featuring piano, expressing joy, with forte dynamics",
+  "dataset_enhanced": true,
+  "vocal_echo_boost": false
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Joy Composition",
+  "emotion": "Joy",
+  "musical_properties": {
+    "tempo_bpm": 120,
+    "tempo_marking": "",
+    "key": "C major",
+    "mode": "major",
+    "instrumentation": [
+      "piano"
+    ],
+    "genre": "uplifting orchestral",
+    "dynamics": "forte"
+  },
+  "structure": {
+    "duration_seconds": 20
+  },
+  "generation_info": {
+    "poem": "test poem",
+    "include_vocals": false
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1763302591,
+  "format": "complete_song_metadata"
+}

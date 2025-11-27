@@ -1,0 +1,19 @@
+The GeneralUser GS SoundFont-compatible sound bank is (C)opyright 2000 by S. Christian Collins.
+
+You may use this bank as desired for your own purposes with the exception that you may not make instruments, presets or samples from this bank available to the public in your own projects without my permission.
+
+Do not distribute GeneralUser GS without the accompanying license file or the documentation (This information can be found within the SFPack archive, or on my website).  If you plan to upload GeneralUser GS to your own website, or provide a link to my site, please let me know.  I want to keep track of where GeneralUser is uploaded.  Do not link directly to the download files.  Link to my website instead, otherwise I am in risk of having the site shut down.
+
+You may not, under any circumstances, make any money off of the distribution of GeneralUser GS.  This bank is provided to the Sound Blaster community free of charge, with only the request that the bank and accompanying files remain unmodified, and available to the community at large.
+
+I hope you enjoy GeneralUser GS!  This SoundFont bank is the product of many years of hard work.
+
+You can find updates to GeneralUser GS and more of my SoundFonts at:
+http://www.sccmusic.250x.com
+  or
+http://www.mwt.net/~maple/sccmusic.htm
+
+I can be reached at: s_chriscollins@hotmail.com.
+
+Thank you!
+~-=Chris

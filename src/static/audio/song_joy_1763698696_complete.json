@@ -1,0 +1,54 @@
+{
+  "title": "Joy Composition",
+  "emotion": "Joy",
+  "musical_properties": {
+    "tempo_bpm": 120,
+    "tempo_marking": "Allegro",
+    "key": "C major",
+    "mode": "major",
+    "instrumentation": [
+      "piano",
+      "strings",
+      "flute"
+    ],
+    "genre": "uplifting orchestral",
+    "dynamics": "forte"
+  },
+  "structure": {
+    "form": "medium verse",
+    "sections": [
+      "intro",
+      "verse",
+      "chorus",
+      "outro"
+    ],
+    "estimated_duration": "40-55 seconds",
+    "duration_seconds": 45
+  },
+  "generation_info": {
+    "status": "generated",
+    "emotion": "Joy",
+    "tempo": 120,
+    "key": "C major",
+    "instrumentation": "piano",
+    "genre": "uplifting orchestral",
+    "duration": 70,
+    "generated_at": 1763698695,
+    "format": "wav",
+    "description": "This is a uplifting orchestral piece designed to evoke a feeling of joy. It is composed in the key of {control_signals['key']} with a tempo of 120 BPM. The primary instrument is the piano, supported by strings, flute. The piece follows a medium verse structure, with an estimated duration of 40-55 seconds.",
+    "prompt": "Generate a uplifting orchestral composition in C major at 120 BPM, featuring piano, expressing joy, with forte dynamics",
+    "dataset_enhanced": true,
+    "vocal_echo_boost": true,
+    "audio_file": "joy_1763698695.wav",
+    "audio_path": "C:\\Users\\heman\\Downloads\\download\\src\\static\\audio\\joy_1763698695.wav",
+    "poem": "The sun is shining bright and warm,\r\nIt lights up the sky.\r\nWith every star, the birds are singing,\r\nOh, what a sound! It's a beautiful day all around.\r\nThe flowers are blooming, a color so fine,\r\nThe breeze is gentle, so soft and kind.\r\nLet's enjoy this day, come what may,\r\nIt's a beautiful day.",
+    "include_vocals": true,
+    "voice_id": "en-US-GuyNeural",
+    "prefer_offline": false,
+    "generation_type": "fallback"
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1763698696,
+  "format": "complete_song_metadata"
+}

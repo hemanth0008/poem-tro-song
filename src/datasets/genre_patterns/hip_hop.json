@@ -1,0 +1,11 @@
+{
+  "name": "Hip Hop",
+  "description": "Consists of a stylized rhythmic music that commonly accompanies rapping, a rhythmic and rhyming speech that is chanted.",
+  "patterns": {
+    "tempo_bpm": [80, 110],
+    "key": ["A minor", "C minor", "D minor"],
+    "instruments": ["drum machine", "sampler", "synthesizer", "turntables", "vocals"],
+    "rhythm_complexity": "medium",
+    "harmony_complexity": "low"
+  }
+}

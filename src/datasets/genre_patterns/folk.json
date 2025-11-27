@@ -1,0 +1,11 @@
+{
+  "name": "Folk",
+  "description": "Traditional music that is typically of unknown authorship and is transmitted orally from one generation to the next.",
+  "patterns": {
+    "tempo_bpm": [70, 120],
+    "key": ["G major", "D major", "A major"],
+    "instruments": ["acoustic guitar", "fiddle", "banjo", "mandolin", "vocals"],
+    "rhythm_complexity": "low",
+    "harmony_complexity": "low"
+  }
+}

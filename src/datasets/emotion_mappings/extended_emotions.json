@@ -1,0 +1,51 @@
+{
+  "excitement": {
+    "tempo_range": [125, 135],
+    "key_preferences": ["A major", "E major", "D major"],
+    "dynamics": "forte",
+    "typical_genres": ["electronic dance", "upbeat pop"],
+    "instrumentation": ["bright synths", "plucks", "sidechained pads", "kick", "snare"]
+  },
+  "joy": {
+    "tempo_range": [110, 128],
+    "key_preferences": ["C major", "G major", "F major"],
+    "dynamics": "forte",
+    "typical_genres": ["upbeat pop", "funk"],
+    "instrumentation": ["clean guitar", "piano", "brass stabs", "claps"]
+  },
+  "anger": {
+    "tempo_range": [120, 150],
+    "key_preferences": ["E minor", "A minor", "D minor"],
+    "dynamics": "fortissimo",
+    "typical_genres": ["rock", "aggressive hip-hop"],
+    "instrumentation": ["distorted guitar", "aggressive drums", "synth bass"]
+  },
+  "resentment": {
+    "tempo_range": [70, 90],
+    "key_preferences": ["D minor", "C minor", "A minor"],
+    "dynamics": "mezzo-forte",
+    "typical_genres": ["dark trap", "alt rock"],
+    "instrumentation": ["moody pads", "808 bass", "sparse piano", "snare rolls"]
+  },
+  "regret": {
+    "tempo_range": [60, 80],
+    "key_preferences": ["B minor", "E minor", "G minor"],
+    "dynamics": "piano",
+    "typical_genres": ["melancholic ballad", "acoustic"],
+    "instrumentation": ["piano", "strings", "soft pad", "acoustic guitar"]
+  },
+  "realization": {
+    "tempo_range": [70, 100],
+    "key_preferences": ["G major", "E minor", "D major"],
+    "dynamics": "mezzo-forte",
+    "typical_genres": ["cinematic", "ambient"],
+    "instrumentation": ["piano arpeggios", "warm pads", "clean guitar swells", "light percussion"]
+  },
+  "calm": {
+    "tempo_range": [60, 80],
+    "key_preferences": ["C major", "G major", "F major"],
+    "dynamics": "piano",
+    "typical_genres": ["ambient", "meditation"],
+    "instrumentation": ["soft pads", "flute", "acoustic guitar", "light percussion"]
+  }
+}

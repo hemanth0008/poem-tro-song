@@ -1,0 +1,71 @@
+{
+  "orchestral": [
+    [
+      "strings",
+      "brass",
+      "woodwinds",
+      "percussion"
+    ],
+    [
+      "strings",
+      "piano",
+      "harp"
+    ],
+    [
+      "solo violin",
+      "strings",
+      "timpani"
+    ]
+  ],
+  "band": [
+    [
+      "electric guitar",
+      "bass",
+      "drums"
+    ],
+    [
+      "acoustic guitar",
+      "bass",
+      "drums",
+      "piano"
+    ],
+    [
+      "piano",
+      "bass",
+      "drums",
+      "saxophone"
+    ]
+  ],
+  "electronic": [
+    [
+      "synth",
+      "drums",
+      "bass"
+    ],
+    [
+      "synth pads",
+      "synth lead",
+      "drums"
+    ],
+    [
+      "piano",
+      "synth pads",
+      "electronic drums"
+    ]
+  ],
+  "acoustic": [
+    [
+      "acoustic guitar",
+      "piano",
+      "upright bass"
+    ],
+    [
+      "piano",
+      "cello",
+      "acoustic guitar"
+    ],
+    [
+      "solo piano"
+    ]
+  ]
+}

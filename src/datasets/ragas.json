@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Yaman",
+    "aroha": "N R G M' P D N S'",
+    "avaroha": "S' N D P M' G R S",
+    "pakad": "N R G R S, P M' G R S",
+    "vadi": "G",
+    "samvadi": "N",
+    "time": "First quarter of night",
+    "emotion": "Devotion, Romance"
+  },
+  {
+    "name": "Bhairav",
+    "aroha": "S r G m P d N S'",
+    "avaroha": "S' N d P m G r S",
+    "pakad": "G m d P, G m r S",
+    "vadi": "d",
+    "samvadi": "r",
+    "time": "First quarter of day",
+    "emotion": "Devotion, Peace"
+  },
+  {
+    "name": "Todi",
+    "aroha": "S r g M' d N S'",
+    "avaroha": "S' N d M' g r S",
+    "pakad": "d M' g r S",
+    "vadi": "d",
+    "samvadi": "g",
+    "time": "Late morning",
+    "emotion": "Pensive, Longing"
+  }
+]

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poem-to-Song Generator</title>
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+    <script>
+        (function() {
+            try {
+                var t = localStorage.getItem('theme');
+                if (!t && window.matchMedia) {
+                    t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                if (t !== 'dark' && t !== 'light') { t = 'light'; }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="/static/style.css?v=4">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        // Prevent Vite client connection attempts
+        window.__vite_plugin_react_preamble_installed__ = true;
+    </script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-bar">
+                <h1>Poem-to-Song Generator</h1>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+                    <span class="toggle-icon">🌙</span>
+                </button>
+            </div>
+            <p class="subtitle">Transform your poetry into beautiful music with our AI-powered song generator</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <div class="section-header">
+                    <h2>Create Your Song</h2>
+                    <p class="section-description">Enter your poem or upload an image to generate a unique song</p>
+                </div>
+                
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="text">Text Input</button>
+                    <button class="tab-btn" data-tab="image">Image Upload</button>
+                </div>
+                
+                <div class="tab-content" id="textTab">
+                    <textarea 
+                        id="poemInput" 
+                        placeholder="Enter your poem here...&#10;&#10;Example:&#10;The sun sets, a mournful hue;&#10;A lonely silence falls on you.&#10;Shadows dance in twilight's embrace,&#10;Memories linger in this quiet place."
+                        rows="8"
+                    ></textarea>
+                </div>
+                
+                <div class="tab-content" id="imageTab" style="display: none;">
+                    <div class="file-upload-container">
+                        <label for="imageInput" class="file-upload-label">
+                            <div class="upload-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                            </div>
+                            <span>Click to upload an image</span>
+                            <span class="upload-hint">or drag and drop</span>
+                        </label>
+                        <input type="file" id="imageInput" accept="image/*" class="file-upload-input">
+                        <div id="imagePreview" class="image-preview"></div>
+                    </div>
+                </div>
+                
+                <div class="style-input">
+                    <label for="styleInput">Style Hint:</label>
+                    <input 
+                        type="text" 
+                        id="styleInput" 
+                        placeholder="e.g., melancholy, joyful, hopeful, energetic, romantic..."
+                    >
+                    <div class="style-tags">
+                        <span class="style-tag" data-style="melancholy">Melancholy</span>
+                        <span class="style-tag" data-style="joyful">Joyful</span>
+                        <span class="style-tag" data-style="romantic">Romantic</span>
+                        <span class="style-tag" data-style="energetic">Energetic</span>
+                    </div>
+                    <div class="vocals-controls" style="margin-top:16px; display:flex; gap:16px; flex-wrap:wrap; align-items:center;">
+                        <label style="display:flex; align-items:center; gap:8px;">
+                            <input type="checkbox" id="includeVocals" checked>
+                            Include Vocals
+                        </label>
+                        <label for="voiceSelect" style="display:flex; align-items:center; gap:8px;">
+                            Voice:
+                            <select id="voiceSelect">
+                                <option value="en-US-JennyNeural">Female Soft (Jenny)</option>
+                                <option value="en-US-GuyNeural">Male Warm (Guy)</option>
+                                <option value="en-US-AriaNeural">Female Bright (Aria)</option>
+                            </select>
+                        </label>
+                        <label style="display:flex; align-items:center; gap:8px;">
+                            <input type="checkbox" id="preferOnlineVoices" checked>
+                            Use Online Voices
+                        </label>
+                    </div>
+                    <div class="diffusion-toggle-container">
+                        <label class="switch">
+                            <input type="checkbox" id="useDiffusion">
+                            <span class="slider round"></span>
+                        </label>
+                        <label for="useDiffusion" style="cursor: pointer;">Use Diffusion (beta)</label>
+                    </div>
+                    <div class="soundfont-hint" style="margin-top: 12px; font-size: 0.85rem; opacity: 0.7;">
+                        <strong>Hint:</strong> SoundFont detected: FluidR3 GM. MIDI rendering active for clearer timbre.
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button id="generateBtn" class="btn btn-primary">Generate Song</button>
+                    <button id="clearBtn" class="btn btn-secondary">Clear</button>
+                </div>
+            </section>
+
+            <section id="pipelineSection" class="result-section" style="display: none;">
+                <h2>Pipeline</h2>
+                <div class="pipeline">
+                    <div class="pipe-step" id="step-analysis">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Poem Analysis</div>
+                    </div>
+                    <div class="pipe-step" id="step-orchestration">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Orchestrator</div>
+                    </div>
+                    <div class="pipe-step" id="step-generation">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Music Generation</div>
+                    </div>
+                    <div class="pipe-step" id="step-rendering">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Rendering</div>
+                    </div>
+                    <div class="pipe-step" id="step-feedback">
+                        <div class="step-dot"></div>
+                        <div class="step-label">Feedback</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="progressSection" class="loading-section" style="display: none;">
+                <div class="progress-wrapper">
+                    <div class="progress-bar" id="progressBar" style="width:0%"></div>
+                </div>
+                <p id="progressText">Starting pipeline...</p>
+            </section>
+
+            <section id="errorSection" class="error-section" style="display: none;">
+                <div id="errorMessage" class="error-box"></div>
+            </section>
+            
+            <section id="loadingSection" class="loading-section" style="display: none;">
+                <div class="loader"></div>
+                <p id="loadingText">Processing...</p>
+            </section>
+
+            <section id="analysisSection" class="result-section" style="display: none;">
+                <h2>Poem Analysis</h2>
+                <div id="analysisResult" class="result-box"></div>
+            </section>
+
+            <section id="controlsSection" class="result-section" style="display: none;">
+                <h2>Musical Control Signals</h2>
+                <div id="controlsResult" class="result-box"></div>
+            </section>
+
+            <section id="outputSection" class="result-section" style="display: none;">
+                <h2>Generated Song</h2>
+                <div id="generationInfo" class="generation-info"></div>
+                <div id="outputResult" class="result-box"></div>
+                <div id="refinementInfo" class="refinement-info"></div>
+            </section>
+
+            
+        </main>
+    </div>
+
+    <script src="/static/script.js?v=4"></script>
+</body>
+</html>

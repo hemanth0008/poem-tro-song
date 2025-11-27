@@ -1,0 +1,55 @@
+{
+  "title": "Joy Composition",
+  "emotion": "Joy",
+  "musical_properties": {
+    "tempo_bpm": 120,
+    "tempo_marking": "Allegro",
+    "key": "C major",
+    "mode": "major",
+    "instrumentation": [
+      "piano",
+      "strings",
+      "flute"
+    ],
+    "genre": "uplifting orchestral",
+    "dynamics": "forte"
+  },
+  "structure": {
+    "form": "extended composition",
+    "sections": [
+      "intro",
+      "verse",
+      "chorus",
+      "bridge",
+      "outro"
+    ],
+    "estimated_duration": "110-130 seconds",
+    "duration_seconds": 120
+  },
+  "generation_info": {
+    "status": "generated",
+    "emotion": "Joy",
+    "tempo": 120,
+    "key": "C major",
+    "instrumentation": "piano",
+    "genre": "uplifting orchestral",
+    "duration": 155,
+    "generated_at": 1763132991,
+    "format": "wav",
+    "description": "This is a uplifting orchestral piece designed to evoke a feeling of joy. It is composed in the key of C major with a tempo of 120 BPM. The primary instrument is the piano, supported by strings, flute. The piece follows a extended composition structure, with an estimated duration of 110-130 seconds.",
+    "prompt": "Generate a uplifting orchestral composition in C major at 120 BPM, featuring piano, expressing joy, with forte dynamics",
+    "dataset_enhanced": true,
+    "audio_file": "joy_1763132991.wav",
+    "audio_path": "C:\\Users\\heman\\Downloads\\download\\src\\static\\audio\\joy_1763132991.wav",
+    "poem": "Live the life you love\nLove the life you live\nFor it is very short\nAnd can never be bought\n' Life can be good oe\nTc. -Qr it,can be bad -\nTae oirwe gotten’ many things\nLe vou eet s es\nA really nice house\nEven a very fine car\nThose fancy things in life\nWon't get you very far\nLife is for enjoyment\n\"Live yours to the fullest -\n. ' Far it is very short oe\n%c., .Aad can never be bought _\nStriving for big riches\nMaybe a waste of time\nMake the best of what you have\nWhile you're still in your prime\nYou've gotten many things\n\"You wish you never had =\n_ ” Life is made for living oe\nOe Whether it’s happy or sad _*\n__ Patricia Grantham -",
+    "include_vocals": true,
+    "voice_id": "en-US-AriaNeural",
+    "prefer_offline": false,
+    "vocal_echo_boost": false,
+    "generation_type": "fallback"
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1763132991,
+  "format": "complete_song_metadata"
+}

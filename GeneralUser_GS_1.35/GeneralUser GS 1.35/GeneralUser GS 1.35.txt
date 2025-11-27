@@ -1,0 +1,67 @@
+The *.SF2 file included in this archive is designed for use with the following SoundFont-compatible sound hardware:
+
+ <> Sound Blaster 32, AWE32 or AWE64 (must have sufficient sample RAM onboard)
+ <> Sound Blaster Live!
+ <> Sound Blaster Audigy
+ <> E-MU APS
+
+Any SoundFont-compatible hardware or software not listed here is unsupported by GeneralUser GS, and is not guaranteed to work or sound correctly.
+
+For help installing the SoundFont as your General MIDI bank, please refer to your sound card's documentation, or visit my online tutorial at http://www.sccmusic.250x.com/sfont/genuser/tutor.htm
+
+Also, make sure you download the Environmental Audio preset for use with the Live! and Audigy sound cards (from my website).  This will ensure the best compatibility between GeneralUser GS and Roland GS Reverb/Chorus specifications when playing MIDI files.  The EAX preset has only been tested on Windows 98, and may not be compatible with other operating systems.
+
+You can find updates to GeneralUser GS, the EAX preset and more of my SoundFonts at:
+http://www.sccmusic.250x.com
+
+I can be reached at: s_chriscollins@hotmail.com.
+
+Thank you!
+~-=Chris
+
+
+---------------------------------------------------
+GeneralUser GS History
+
+
+Changes for v1.35
+
+<> Made compatible with Sound Blaster Audigy and EMU APS.
+<> Minor tweaks.
+
+
+Changes for v1.3
+
+<> Combined AWE32/64 and Live! versions into one bank compatible with both sound cards.
+<> Resampled Marimba.
+<> Standard snare now sounds much more realistic.
+<> Cymbals act appropriately when played soft, making decent-sounding cymbal rolls possible.
+<> Replaced Synth Brass 1, Square Lead and Sawtooth lead.  The old Square Lead and Sawtooth lead can be found in bank 12.
+<> Countless other modifications to instruments in the bank, including balance fixes.
+
+
+Changes for v1.2
+
+Both versions:
+<> Adjusted piano 1 and 2 brightness.
+<> Adjusted tuning of Marimba -- attack still sounds strange in Live! version, can't figure out why.
+<> Fixed crackling in Clean Guitar (and variants).
+<> Increased volume of high Trumpet notes.
+<> Other small changes.
+
+Live! version:
+<> Fixed Hi-hat cutoff bug that showed up courtesy of the Creative Labs driver.
+<> Fixed bad attack on Harpsichord sound.
+<> Fixed some more synth sounds that weren't right because the Live! driver screwed up the filter settings.
+
+
+Changes for v1.1
+
+Both versions:
+<> Reworked the string ensemble using same samples.  Sounds more full now and is in stereo.
+<> Adjusted balance/envelopes of some woodwinds.
+<> Made orchestral snare velocity sensitive.
+<> Other small tweaks here and there.
+
+Live! version:
+<> Fixed some synth sounds that weren't right because the Live! driver screwed up the filter settings.

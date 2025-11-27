@@ -1,0 +1,9 @@
+/*-----------------------------------------------------------------------------
+Arachno SoundFont Documentation - Printable Version Additional Stylesheet File
+Version 1.2 - Copyright (C) 2010-2012 Maxime Abbey
+-----------------------------------------------------------------------------*/
+
+ol.screenshot, ul.screenshot {
+	position: relative;
+	margin-left: 15px;
+}

@@ -1,0 +1,102 @@
+{
+  "romantic ballad": {
+    "tempo_range": [
+      60,
+      85
+    ],
+    "key_preferences": [
+      "E\u266d major",
+      "A major",
+      "D major"
+    ],
+    "rhythm_patterns": [
+      "4/4 with gentle arpeggios",
+      "3/4 waltz-like"
+    ],
+    "typical_instruments": [
+      "piano",
+      "strings",
+      "acoustic guitar"
+    ]
+  },
+  "melancholic ballad": {
+    "tempo_range": [
+      55,
+      75
+    ],
+    "key_preferences": [
+      "A minor",
+      "D minor",
+      "G minor"
+    ],
+    "rhythm_patterns": [
+      "4/4 with sparse notes",
+      "6/8 flowing"
+    ],
+    "typical_instruments": [
+      "piano",
+      "cello",
+      "acoustic guitar"
+    ]
+  },
+  "upbeat pop": {
+    "tempo_range": [
+      100,
+      130
+    ],
+    "key_preferences": [
+      "C major",
+      "G major",
+      "F major"
+    ],
+    "rhythm_patterns": [
+      "4/4 with syncopation",
+      "4/4 with driving beat"
+    ],
+    "typical_instruments": [
+      "electric guitar",
+      "drums",
+      "synth"
+    ]
+  },
+  "electronic dance": {
+    "tempo_range": [
+      120,
+      140
+    ],
+    "key_preferences": [
+      "F minor",
+      "C minor",
+      "G minor"
+    ],
+    "rhythm_patterns": [
+      "4/4 with four-on-floor",
+      "4/4 with breakbeats"
+    ],
+    "typical_instruments": [
+      "synth",
+      "drums",
+      "bass"
+    ]
+  },
+  "ambient": {
+    "tempo_range": [
+      60,
+      90
+    ],
+    "key_preferences": [
+      "E minor",
+      "B minor",
+      "D major"
+    ],
+    "rhythm_patterns": [
+      "free-flowing",
+      "subtle pulse"
+    ],
+    "typical_instruments": [
+      "synth pads",
+      "piano",
+      "atmospheric sounds"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Hope Composition",
+  "emotion": "Hope",
+  "musical_properties": {
+    "tempo_bpm": 130,
+    "tempo_marking": "Andante",
+    "key": "G major",
+    "mode": "major",
+    "instrumentation": [
+      "piano",
+      "violin",
+      "choir",
+      "tabla"
+    ],
+    "genre": "inspirational orchestral",
+    "dynamics": "softer"
+  },
+  "structure": {
+    "form": "medium verse",
+    "sections": [
+      "intro",
+      "verse",
+      "chorus",
+      "outro"
+    ],
+    "estimated_duration": "40-55 seconds",
+    "duration_seconds": 45
+  },
+  "generation_info": {
+    "status": "generated",
+    "emotion": "Hope",
+    "tempo": 130,
+    "key": "G major",
+    "instrumentation": "piano",
+    "genre": "inspirational orchestral",
+    "duration": 75,
+    "generated_at": 1763281490,
+    "format": "wav",
+    "description": "This is a inspirational orchestral piece designed to evoke a feeling of hope. It is composed in the key of G major with a tempo of 130 BPM. The primary instrument is the piano, supported by violin, choir, tabla. The piece follows a medium verse structure, with an estimated duration of 40-55 seconds.",
+    "prompt": "Generate a inspirational orchestral composition in G major at 130 BPM, featuring piano, expressing hope, with softer dynamics",
+    "dataset_enhanced": true,
+    "audio_file": "hope_1763281490.wav",
+    "audio_path": "C:\\Users\\heman\\Downloads\\download\\src\\static\\audio\\hope_1763281490.wav",
+    "poem": "Hold fast to dreams\nFor if dreams die\nLife is a broken-winged bird\nThat cannot fly.\n\nHold fast to dreams\nFor when dreams go\nLife is a barren field\nFrozen with snow.",
+    "include_vocals": true,
+    "voice_id": "en-US-GuyNeural",
+    "prefer_offline": true,
+    "vocal_echo_boost": false,
+    "generation_type": "fallback"
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1763281490,
+  "format": "complete_song_metadata"
+}

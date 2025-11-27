@@ -1,0 +1,57 @@
+{
+  "title": "Anger Composition",
+  "emotion": "Anger",
+  "musical_properties": {
+    "tempo_bpm": 140,
+    "tempo_marking": "Presto",
+    "key": "D minor",
+    "mode": "minor",
+    "instrumentation": [
+      "drums",
+      "electric guitar",
+      "bass"
+    ],
+    "genre": "aggressive rock",
+    "dynamics": "fortissimo"
+  },
+  "structure": {
+    "form": "extended composition",
+    "sections": [
+      "intro",
+      "verse",
+      "chorus",
+      "bridge",
+      "outro"
+    ],
+    "estimated_duration": "110-130 seconds",
+    "duration_seconds": 120
+  },
+  "generation_info": {
+    "status": "generated",
+    "emotion": "Anger",
+    "tempo": 140,
+    "key": "D minor",
+    "instrumentation": "drums",
+    "genre": "aggressive rock",
+    "duration": 95,
+    "generated_at": 1763387804,
+    "format": "wav",
+    "description": "This is a aggressive rock piece designed to evoke a feeling of anger. It is composed in the key of D minor with a tempo of 140 BPM. The primary instrument is the drums, supported by electric guitar, bass. The piece follows a extended composition structure, with an estimated duration of 110-130 seconds.",
+    "prompt": "Generate a aggressive rock composition in D minor at 140 BPM, featuring drums, expressing anger, with fortissimo dynamics",
+    "dataset_enhanced": true,
+    "vocal_echo_boost": true,
+    "diffusion_used": false,
+    "diffusion_fallback": true,
+    "audio_file": "anger_1763387804.wav",
+    "audio_path": "C:\\Users\\heman\\Downloads\\download\\src\\static\\audio\\anger_1763387804.wav",
+    "poem": "A trusting little leaf of green,\nA bold audacious frost;\nA rendezvous, a kiss or two,\nAnd youth for ever lost.\nAh, me!\nThe bitter, bitter cost.\n\nA flaunting patch of vivid red,\nThat quivers in the sun;\nA windy gust, a grave of dust,\nThe little race is run.\nAh, me!\nWere that the only one.",
+    "include_vocals": true,
+    "voice_id": "en-US-AriaNeural",
+    "prefer_offline": false,
+    "generation_type": "fallback"
+  },
+  "refinement_applied": false,
+  "refinement_report": {},
+  "rendered_at": 1763387835,
+  "format": "complete_song_metadata"
+}

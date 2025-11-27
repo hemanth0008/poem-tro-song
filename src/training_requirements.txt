@@ -1,0 +1,31 @@
+# Training Pipeline Requirements
+# Install with: pip install -r training_requirements.txt
+
+# Core ML Frameworks
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+
+# Audio Generation
+audiocraft>=1.3.0
+scipy>=1.10.0
+
+# OCR (Optional - install one)
+easyocr>=1.7.0
+# pytesseract>=0.3.10  # Uncomment if using Tesseract instead
+
+# Evaluation and Metrics
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# Data Processing
+Pillow>=9.5.0
+requests>=2.31.0
+
+# Training Utilities
+tqdm>=4.65.0
+tensorboard>=2.13.0
+
+# Already installed in main app
+flask>=3.0.0
+sentencepiece>=0.1.99

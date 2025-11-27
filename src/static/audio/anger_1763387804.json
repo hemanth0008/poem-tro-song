@@ -1,0 +1,17 @@
+{
+  "status": "generated",
+  "emotion": "Anger",
+  "tempo": 140,
+  "key": "D minor",
+  "instrumentation": "drums",
+  "genre": "aggressive rock",
+  "duration": 95,
+  "generated_at": 1763387804,
+  "format": "audio_metadata",
+  "description": "This is a aggressive rock piece designed to evoke a feeling of anger. It is composed in the key of D minor with a tempo of 140 BPM. The primary instrument is the drums, supported by electric guitar, bass. The piece follows a extended composition structure, with an estimated duration of 110-130 seconds.",
+  "prompt": "Generate a aggressive rock composition in D minor at 140 BPM, featuring drums, expressing anger, with fortissimo dynamics",
+  "dataset_enhanced": true,
+  "vocal_echo_boost": false,
+  "diffusion_used": false,
+  "diffusion_fallback": true
+}

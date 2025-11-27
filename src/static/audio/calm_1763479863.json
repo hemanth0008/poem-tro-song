@@ -1,0 +1,15 @@
+{
+  "status": "generated",
+  "emotion": "Calm",
+  "tempo": 60,
+  "key": "F major",
+  "instrumentation": "acoustic guitar",
+  "genre": "ambient meditation",
+  "duration": 35,
+  "generated_at": 1763479863,
+  "format": "audio_metadata",
+  "description": "This is a ambient meditation piece designed to evoke a feeling of calm. It is composed in the key of F major with a tempo of 60 BPM. The primary instrument is the acoustic guitar, supported by harp, soft strings. The piece follows a short verse structure, with an estimated duration of 12-18 seconds.",
+  "prompt": "Generate a ambient meditation composition in F major at 60 BPM, featuring acoustic guitar, expressing calm, with pianissimo dynamics",
+  "dataset_enhanced": true,
+  "vocal_echo_boost": false
+}

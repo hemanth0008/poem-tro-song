@@ -1,0 +1,25 @@
+# Python
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Archives
+*.zip
+*.tar.gz
+*.7z
+*.sfArk
+
+# Soundfonts
+*.sf2
+
+# Builds
+ffmpeg-*-essentials_build.*
+ffmpeg-*-full_build.*
+codexffmpeg-*.tar.gz
+codexffmpeg-*.zip
+FFmpeg-n8.0.tar.gz
+FFmpeg-n8.0.zip
+
+# Data
+data/provenance.db
